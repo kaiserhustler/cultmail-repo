@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ink &amp; Ledger — Editorial Email Retention for Shopify Brands</title>
+  <meta name="description" content="We turn paid traffic into repeat orders for founder-led Shopify brands using human-written direct-response email and high-converting Klaviyo architecture. No AI fluff. No margin-killing discounts." />
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --text: #141414;
+      --muted: #525252;
+      --border: #e4e2dd;
+      --accent: #141414;
+      --accent-hover: #2e2e2e;
+      --highlight: #f1efe9;
+      --max-w: 760px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 20px;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      padding: 36px 0 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .header-cta {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1.5px solid var(--text);
+      padding-bottom: 2px;
+      transition: opacity 0.2s ease;
+    }
+
+    .header-cta:hover {
+      opacity: 0.7;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(32px, 5vw, 46px);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+
+    .subhead {
+      font-size: 19px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 34px;
+      max-width: 660px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      padding: 15px 28px;
+      border-radius: 4px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .cta-note {
+      display: block;
+      margin-top: 12px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 52px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      margin-bottom: 18px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .callout-box {
+      background-color: var(--highlight);
+      border-left: 3px solid var(--text);
+      padding: 22px 24px;
+      margin: 28px 0;
+      font-size: 16.5px;
+    }
+
+    /* 3 Pillars */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 26px;
+      border-radius: 4px;
+    }
+
+    .card-num {
+      font-family: Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .card h3 {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      font-size: 15.5px;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    /* Case Studies */
+    .case-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      margin-top: 28px;
+    }
+
+    .case-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .case-img-placeholder {
+      background-color: #eceae4;
+      border-bottom: 1px solid var(--border);
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .case-img-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .case-body {
+      padding: 24px;
+    }
+
+    .case-tag {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .case-metric {
+      font-family: Georgia, serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .case-body p {
+      font-size: 15.5px;
+      color: var(--muted);
+    }
+
+    /* Process List */
+    .step-list {
+      list-style: none;
+      margin-top: 24px;
+    }
+
+    .step-list li {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .step-list li:last-child {
+      border-bottom: none;
+    }
+
+    .step-badge {
+      background: var(--text);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 3px;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    /* Final CTA */
+    .final-cta {
+      padding: 64px 0;
+      text-align: left;
+      border-bottom: none;
+    }
+
+    footer {
+      padding: 28px 0 48px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (min-width: 680px) {
+      .case-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+      <a href="#" class="brand">Ink &amp; Ledger</a>
+      <a href="#audit" class="header-cta">Request Free Loom Audit &rarr;</a>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="eyebrow">For Founder-Led Shopify Brands</div>
+      <h1>Turn Paid Traffic Into Repeat Orders — Without AI Fluff or Margin-Killing Discounts.</h1>
+      <p class="subhead">
+        Most DTC brands spend thousands on Meta Ads only to send robotic, image-heavy Klaviyo templates that land in Gmail's Promotions tab. We combine technical Klaviyo architecture with 100% human, story-driven copywriting that gets read, replied to, and bought from at full price.
+      </p>
+      <a href="https://cal.com/YOUR-LINK-HERE" target="_blank" rel="noopener" class="btn-primary">
+        Book a 15-Minute Retention Diagnostic
+      </a>
+      <span class="cta-note">No pitch decks. Just a direct look at where your current flows are leaking revenue.</span>
+    </div>
+
+    <!-- THE PROBLEM -->
+    <section>
+      <h2>Why Most Shopify Email Programs Stall Under 15% of Total Revenue</h2>
+      <p>
+        Right now, every brand on Shopify has access to the exact same AI templates and drag-and-drop banners. Customers are blind to them, and Gmail's spam filters are aggressively punishing heavy, generic promotional blasts.
+      </p>
+      <p>
+        When open rates drop, most agencies panic and tell you to run another 15% or 20% off sale. You get a temporary spike in cash, train your customers never to pay full price, and destroy your net profit.
+      </p>
+      <div class="callout-box">
+        <strong>Our rule is simple:</strong> Your email list shouldn't be a digital coupon book. When your emails read like sharp, entertaining notes from the founder instead of a corporate catalog, subscribers look forward to opening them—and buy without needing a discount code.
+      </div>
+    </section>
+
+    <!-- WHAT WE DO -->
+    <section>
+      <h2>How We Build Your Back-End Revenue Engine</h2>
+      <div class="grid-3">
+        <div class="card">
+          <span class="card-num">01 / TECHNICAL ARCHITECTURE</span>
+          <h3>High-Converting Core Flows</h3>
+          <p>
+            Our technical team rebuilds and segments your 6 foundational Klaviyo flows (Welcome, Abandoned Checkout, Browse Abandonment, Post-Purchase, Winback, and Sunset) to capture lost traffic automatically around the clock.
+          </p>
+        </div>
+        <div class="card">
+          <span class="card-num">02 / HUMAN DIRECT-RESPONSE COPY</span>
+          <h3>Story-Driven Weekly Campaigns</h3>
+          <p>
+            Zero ChatGPT templates. We write 3 weekly plain-text and clean-editorial campaigns built on buyer psychology, brand stories, and product education that land in the Primary inbox and drive full-price orders.
+          </p>
+        </div>
+        <div class="card">
+          <span class="card-num">03 / DELIVERABILITY &amp; LIST HYGIENE</span>
+          <h3>Inbox Placement Protection</h3>
+          <p>
+            We clean dead segments, optimize sending reputation, and trigger real customer replies—signaling to Gmail and Apple Mail that your brand belongs in the Primary tab, not Spam.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section>
+      <h2>Selected Klaviyo Architecture &amp; Retention Benchmarks</h2>
+      <p>
+        Recent back-end performance from our technical implementation team across DTC supplement, beverage, and grooming accounts:
+      </p>
+      <div class="case-grid">
+        <!-- CASE 1 -->
+        <div class="case-card">
+          <div class="case-img-placeholder">
+            <!-- Reemplaza este div con: <img src="case-1.png" alt="Klaviyo Revenue Dashboard 1" /> -->
+            [Insert Anonymized Klaviyo Dashboard Screenshot #1]
+          </div>
+          <div class="case-body">
+            <span class="case-tag">DTC Supplements / Consumables</span>
+            <div class="case-metric">$42,800/mo Attributed Email Revenue</div>
+            <p>
+              Rebuilt Welcome and Abandoned Checkout flows with behavior-based splits and plain-text follow-ups, lifting email attribution from 11% to 29% of store revenue within 60 days.
+            </p>
+          </div>
+        </div>
+
+        <!-- CASE 2 -->
+        <div class="case-card">
+          <div class="case-img-placeholder">
+            <!-- Reemplaza este div con: <img src="case-2.png" alt="Klaviyo Revenue Dashboard 2" /> -->
+            [Insert Anonymized Klaviyo Dashboard Screenshot #2]
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Functional Coffee &amp; Beverage</span>
+            <div class="case-metric">34% Repeat Purchase Rate Lift</div>
+            <p>
+              Implemented post-purchase replenishment timing and editorial campaign cadence, increasing second-order conversion without relying on sitewide discount blasts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section>
+      <h2>How We Work Together</h2>
+      <ul class="step-list">
+        <li>
+          <span class="step-badge">DAY 1–7</span>
+          <div>
+            <strong>Forensic Audit &amp; Deliverability Fix:</strong> We inspect your Klaviyo setup, domain authentication, pop-up capture rate, and current flow leaks.
+          </div>
+        </li>
+        <li>
+          <span class="step-badge">DAY 8–21</span>
+          <div>
+            <strong>Core Flow Reconstruction:</strong> Our technical team builds and QA-tests your automated revenue flows while we write the behavioral copy sequences.
+          </div>
+        </li>
+        <li>
+          <span class="step-badge">ONGOING</span>
+          <div>
+            <strong>Weekly Editorial Campaigns &amp; Optimization:</strong> We send 3 human-written campaigns every week, A/B test angles, and track net attributed revenue every 14 days.
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- FINAL CTA -->
+    <div class="final-cta" id="audit">
+      <h2>Want to See What Your List Is Leaving on the Table?</h2>
+      <p class="subhead">
+        Book a quick 15-minute diagnostic call. We'll walk through your current checkout and post-purchase gaps live—and show you the exact roadmap to turn more of your ad clicks into repeat buyers.
+      </p>
+      <a href="https://cal.com/YOUR-LINK-HERE" target="_blank" rel="noopener" class="btn-primary">
+        Schedule Your 15-Minute Diagnostic
+      </a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <span>&copy; 2027 Ink &amp; Ledger. All rights reserved.</span>
+      <span>Direct-Response Email &amp; Klaviyo Retention for Shopify</span>
+    </footer>
+  </div>
+
+</body>
+</html>

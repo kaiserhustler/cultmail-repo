@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cultmail | Plain-Text Email Retention for Shopify Brands</title>
   <meta name="description" content="Discounts rent customers. Cult emails keep them. We turn paid traffic into repeat orders for founder-led Shopify brands using human-written direct-response email and high-converting Klaviyo architecture." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23141414'/><text x='50' y='68' font-family='Georgia, serif' font-weight='700' font-size='54' fill='%23faf9f6' text-anchor='middle'>Cm</text></svg>">
   <style>
     :root {
       --bg: #faf9f6;
@@ -50,11 +51,8 @@
     }
 
     .brand {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 22px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--text);
+      display: inline-flex;
+      align-items: center;
       text-decoration: none;
     }
 
@@ -314,7 +312,11 @@
   <div class="container">
     <!-- HEADER -->
     <header>
-      <a href="#" class="brand">Cultmail</a>
+      <a href="#" class="brand" aria-label="Cultmail Home">
+        <svg width="132" height="32" viewBox="0 0 132 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="24" fill="#141414" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="25" letter-spacing="-0.03em">Cultmail<tspan fill="#B8332A">.</tspan></text>
+        </svg>
+      </a>
       <a href="#audit" class="header-cta">Request Free Loom Audit &rarr;</a>
     </header>
 
@@ -417,13 +419,13 @@
       <h2>How We Work Together</h2>
       <ul class="step-list">
         <li>
-          <span class="step-badge">DAY 1–7</span>
+          <span class="step-badge">DAY 1-7</span>
           <div>
             <strong>Forensic Audit &amp; Deliverability Fix:</strong> We inspect your Klaviyo setup, domain authentication, pop-up capture rate, and current flow leaks.
           </div>
         </li>
         <li>
-          <span class="step-badge">DAY 8–21</span>
+          <span class="step-badge">DAY 8-21</span>
           <div>
             <strong>Core Flow Reconstruction:</strong> Our technical team builds and QA-tests your automated revenue flows while we write the behavioral copy sequences.
           </div>

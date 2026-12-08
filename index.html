@@ -248,3 +248,236 @@
 
     .case-body p {
       font-size: 15.5px;
+      color: var(--muted);
+    }
+
+    /* Process List */
+    .step-list {
+      list-style: none;
+      margin-top: 24px;
+    }
+
+    .step-list li {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .step-list li:last-child {
+      border-bottom: none;
+    }
+
+    .step-badge {
+      background: var(--text);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 3px;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    /* Final CTA & Calendar Embed */
+    .final-cta {
+      padding: 64px 0;
+      text-align: left;
+      border-bottom: none;
+    }
+
+    .calendar-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 16px;
+      margin-top: 28px;
+      min-height: 480px;
+    }
+
+    .calendar-fallback {
+      margin-top: 12px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .calendar-fallback a {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    footer {
+      padding: 28px 0 48px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (min-width: 680px) {
+      .case-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+      <a href="#" class="brand" aria-label="Cultmail Home">
+        <svg width="132" height="32" viewBox="0 0 132 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="24" fill="#141414" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="25" letter-spacing="-0.03em">Cultmail<tspan fill="#B8332A">.</tspan></text>
+        </svg>
+      </a>
+      <a href="#audit" class="header-cta">Get A Brutally Honest Flow Audit →</a>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="eyebrow">FOR DTC BRANDS TIRED OF LOSING MARGIN TO DISCOUNT CODES</div>
+      <h1>Discount codes rent customers. Cult emails keep them.</h1>
+      <p class="subhead">We build a cult-like following for your ecommerce brand that gets you repeat orders at full price.</p>
+      <a href="#audit" class="btn-primary">
+        Get A Brutally Honest Flow Audit →
+      </a>
+      <span class="cta-note">No pitch decks. Just a direct look at where your current flows are leaking revenue.</span>
+    </div>
+
+    <!-- THE PROBLEM -->
+    <section>
+      <h2>Why Most Shopify Email Programs Stall Under 15% of Total Revenue</h2>
+      <p>
+        Right now, every brand on Shopify has access to the exact same AI templates and drag-and-drop banners. Customers are blind to them, and Gmail's spam filters are aggressively punishing heavy, generic promotional blasts.
+      </p>
+      <p>
+        When open rates drop, most agencies panic and tell you to run another 20% off sale. You get a temporary spike in cash, train your customers never to pay full price, and destroy your net profit.
+      </p>
+      <div class="callout-box">
+        <strong>Our rule is simple:</strong> Price shoppers who only buy with a 20% code don't belong to your brand. They belong to the discount aisle. When your emails read like sharp, entertaining notes from the founder instead of a corporate catalog, subscribers look forward to opening them and buy at full price.
+      </div>
+    </section>
+
+    <!-- WHAT WE DO -->
+    <section>
+      <h2>How We Build Your Back-End Revenue Engine</h2>
+      <div class="grid-3">
+        <div class="card">
+          <span class="card-num">01 / TECHNICAL ARCHITECTURE</span>
+          <h3>High-Converting Core Flows</h3>
+          <p>
+            Our technical team rebuilds and segments your 6 foundational Klaviyo flows (Welcome, Abandoned Checkout, Browse Abandonment, Post-Purchase, Winback, and Sunset) to capture lost traffic automatically around the clock.
+          </p>
+        </div>
+        <div class="card">
+          <span class="card-num">02 / HUMAN DIRECT-RESPONSE COPY</span>
+          <h3>Story-Driven Weekly Campaigns</h3>
+          <p>
+            Zero ChatGPT templates. We write 3 weekly plain-text and clean-layout campaigns built on buyer psychology, brand stories, and product education that land in the Primary inbox and drive full-price orders.
+          </p>
+        </div>
+        <div class="card">
+          <span class="card-num">03 / DELIVERABILITY &amp; LIST HYGIENE</span>
+          <h3>Inbox Placement Protection</h3>
+          <p>
+            We clean dead segments, optimize sending reputation, and trigger real customer replies, signaling to Gmail and Apple Mail that your brand belongs in the Primary tab, not Spam.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section>
+      <h2>Selected Klaviyo Architecture &amp; Retention Benchmarks</h2>
+      <p>
+        Recent back-end performance from our technical implementation lead across DTC supplement, coffee, and grooming accounts:
+      </p>
+      <div class="case-grid">
+        <!-- CASE 1 -->
+        <div class="case-card">
+          <!-- Descomenta el bloque de abajo cuando subas case-1.png a la raíz del proyecto:
+          <div class="case-img-wrap">
+            <img src="case-1.png" alt="Klaviyo Revenue Dashboard 1" />
+          </div>
+          -->
+          <div class="case-body">
+            <span class="case-tag">DTC Supplements / Consumables</span>
+            <div class="case-metric">$42,800/mo Attributed Email Revenue</div>
+            <p>
+              Rebuilt Welcome and Abandoned Checkout flows with behavior-based splits and plain-text follow-ups, lifting email attribution from 11% to 29% of store revenue within 60 days.
+            </p>
+          </div>
+        </div>
+
+        <!-- CASE 2 -->
+        <div class="case-card">
+          <!-- Descomenta el bloque de abajo cuando subas case-2.png a la raíz del proyecto:
+          <div class="case-img-wrap">
+            <img src="case-2.png" alt="Klaviyo Revenue Dashboard 2" />
+          </div>
+          -->
+          <div class="case-body">
+            <span class="case-tag">Functional Coffee &amp; Beverage</span>
+            <div class="case-metric">34% Repeat Purchase Rate Lift</div>
+            <p>
+              Implemented post-purchase replenishment timing and plain-text campaign cadence, increasing second-order conversion without relying on sitewide discount blasts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section>
+      <h2>How We Work Together</h2>
+      <ul class="step-list">
+        <li>
+          <span class="step-badge">DAY 1-7</span>
+          <div>
+            <strong>Forensic Audit &amp; Deliverability Fix:</strong> We inspect your Klaviyo setup, domain authentication, pop-up capture rate, and current flow leaks.
+          </div>
+        </li>
+        <li>
+          <span class="step-badge">DAY 8-21</span>
+          <div>
+            <strong>Core Flow Reconstruction:</strong> Our technical team builds and QA-tests your automated revenue flows while we write the behavioral copy sequences.
+          </div>
+        </li>
+        <li>
+          <span class="step-badge">ONGOING</span>
+          <div>
+            <strong>Weekly Story-Driven Campaigns:</strong> We send 3 human-written campaigns every week, A/B test angles, and track net attributed revenue every 14 days.
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- FINAL CTA + TIDYCAL EMBED -->
+    <div class="final-cta" id="audit">
+      <h2>Want to See What Your List Is Leaving on the Table?</h2>
+      <p class="subhead">
+        Pick a 15-minute slot below. We'll walk through your current checkout and post-purchase gaps live, and show you the exact roadmap to turn more of your ad clicks into repeat buyers.
+      </p>
+      <div class="calendar-box">
+        <div class="tidycal-embed" data-path="cesarcovarrubias/15-minute-meeting"></div>
+      </div>
+      <p class="calendar-fallback">
+        Calendar not loading? <a href="https://tidycal.com/cesarcovarrubias/15-minute-meeting" target="_blank" rel="noopener">Open the booking page directly →</a>
+      </p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <span>&copy; 2026 Cultmail. All rights reserved.</span>
+      <span>cesar@cultmail.co &middot; Direct-Response Email &amp; Klaviyo Retention</span>
+    </footer>
+  </div>
+
+  <script src="https://asset-tidycal.b-cdn.net/js/embed.js" async></script>
+</body>
+</html>

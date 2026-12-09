@@ -34,6 +34,14 @@
       margin-left: auto;
       margin-right: auto;
     }
+    /* Long paragraphs stay left-aligned, full width */
+    section > p.long,
+    .final-cta > .subhead.long {
+      text-align: left;
+      max-width: none;
+      margin-left: 0;
+      margin-right: 0;
+    }
  
     /* Header */
     header {
@@ -204,10 +212,10 @@
     <!-- PROBLEM -->
     <section>
       <h2>You’re Raising Bargain-Bin Addicts, Not True Believers.</h2>
-      <p>
+      <p class="long">
         Right now, every brand on Shopify has access to the exact same AI templates and drag-and-drop banners. Customers are blind to them, and Gmail's spam filters are aggressively punishing heavy, generic promotional blasts.
       </p>
-      <p>
+      <p class="long">
         When open rates drop, most agencies panic and tell you to run another 20% off sale. You get a temporary spike in cash, train your customers never to pay full price, and destroy your net profit.
       </p>
       <div class="callout-box">
@@ -248,17 +256,17 @@
       <h2>How I Wire Your List to Buy at Full Price</h2>
       <div class="grid-3">
         <div class="card">
-          <span class="card-num">01 / Flows</span>
-          <h3>Revenue That Runs While You Sleep</h3>
-          <p>
-            I rebuild your 6 core Klaviyo flows (Welcome, Abandoned Checkout, Browse Abandonment, Post-Purchase, Win-Back, and Sunset) and judge each one by the revenue it earns per recipient. A flow that doesn't earn gets rewritten or removed.
-          </p>
-        </div>
-        <div class="card">
-          <span class="card-num">02 / Campaigns</span>
+          <span class="card-num">01 / Campaigns</span>
           <h3>Full-Price Revenue on Send Days</h3>
           <p>
             Three story-driven campaigns a week, written by hand. Each one is measured by revenue per recipient and by whether it sold without a discount code. A campaign that only wins with 20% off counts as a loss.
+          </p>
+        </div>
+        <div class="card">
+          <span class="card-num">02 / Flows</span>
+          <h3>Revenue That Runs While You Sleep</h3>
+          <p>
+            I rebuild your 6 core Klaviyo flows (Welcome, Abandoned Checkout, Browse Abandonment, Post-Purchase, Win-Back, and Sunset) and judge each one by the revenue it earns per recipient. A flow that doesn't earn gets rewritten or removed.
           </p>
         </div>
         <div class="card">
@@ -301,11 +309,11 @@
     <!-- RESULTS -->
     <section>
       <h2>Receipts From Brands That Quit the Discount Habit</h2>
-      <p>
+      <p class="long">
         Recent results from my work with DTC supplement, coffee, and grooming brands. Every client is under NDA, so I don't name them. That's why my offer is a live A/B test on your own list.
       </p>
-      <p>
-        For scale: across e-commerce, standard promotional campaigns average around $0.11–$0.25 per recipient, while the top 10% of brands clear $0.50+ per send without relying on sitewide markdowns.
+      <p class="long">
+        For scale: Klaviyo's 2023 benchmark report put the average email campaign at about $0.11 per recipient (<a href="https://community.klaviyo.com/strategic-advice-27/klaviyo-s-benchmark-report-takeaways-and-use-cases-12028?fid=90&amp;tid=12028" target="_blank" rel="noopener">source</a>).
       </p>
       <div class="case-grid">
         <div class="card">
@@ -401,7 +409,7 @@
     <!-- FINAL CTA + TIDYCAL -->
     <div class="final-cta" id="audit">
       <h2>Your Agency Won't Take This Bet. I Will.</h2>
-      <p class="subhead">
+      <p class="subhead long">
         You've seen the terms: 48 hours to build, 14 days of live testing on half your list, and a 10% bar I have to clear before I get paid. Most agencies report opens and clicks and bill you either way. <mark class="hl">I'm betting my fee on one number</mark>: how much each person on your list is worth. Pick 20 minutes below and we'll set up the test.
       </p>
       <div class="calendar-box">

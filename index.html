@@ -3,490 +3,174 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cultmail | Direct-Response Email Retention for Shopify Brands Made by Humans</title>
-  <meta name="description" content="Discounts rent customers. Cult emails keep them. We turn paid traffic into repeat orders for founder-led Shopify brands using human-written direct-response email and high-converting Klaviyo architecture." />
+  <title>Cultmail | Human-Written Email That Raises Revenue Per Subscriber</title>
+  <meta name="description" content="Discounts rent customers. Cult emails keep them. I write human direct-response email and build Klaviyo flows for founder-led Shopify brands, judged on one number: revenue per subscriber." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23141414'/><text x='50' y='68' font-family='Georgia, serif' font-weight='700' font-size='54' fill='%23faf9f6' text-anchor='middle'>Cm</text></svg>">
   <style>
     :root {
-      --bg: #faf9f6;
-      --paper-tint: #f2efe8;
-      --surface: #ffffff;
-      --text: #141414;
-      --muted: #525252;
-      --border: #dedad0;
-      --accent: #141414;
-      --accent-hover: #2e2e2e;
-      --crimson: #B8332A;
-      --max-w: 760px;
+      --bg: #faf9f6; --tint: #f2efe8; --surface: #fff; --text: #141414; --muted: #474747;
+      --border: #dedad0; --hover: #2e2e2e; --crimson: #B8332A; --max-w: 760px;
     }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    html { scroll-behavior: smooth; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
-      font-size: 17px;
+      background: var(--bg); color: var(--text); padding: 0 20px;
+      font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       -webkit-font-smoothing: antialiased;
-      padding: 0 20px;
     }
-
-    .container {
-      max-width: var(--max-w);
-      margin: 0 auto;
+    .container { max-width: var(--max-w); margin: 0 auto; }
+    p { margin-bottom: 18px; }
+    p:last-child { margin-bottom: 0; }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif; font-size: clamp(36px, 5vw, 44px);
+      line-height: 1.12; letter-spacing: -0.025em; font-weight: 700; margin-bottom: 24px;
     }
-
+    section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+ 
     /* Header */
     header {
-      padding: 36px 0 24px;
-      border-bottom: 1.5px solid var(--text);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
+      padding: 36px 0 24px; border-bottom: 1.5px solid var(--text);
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
     }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      text-decoration: none;
-    }
-
+    .brand { display: inline-flex; text-decoration: none; }
     .header-cta {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--text);
-      text-decoration: none;
-      border-bottom: 1.5px solid var(--text);
-      padding-bottom: 2px;
-      transition: opacity 0.2s ease;
+      font-size: 14px; font-weight: 600; color: var(--text); text-decoration: none;
+      border-bottom: 1.5px solid var(--text); padding-bottom: 2px;
     }
-
-    .header-cta:hover {
-      opacity: 0.7;
-    }
-
+    .header-cta:hover { opacity: .7; }
+ 
     /* Hero */
-    .hero {
-      padding: 64px 0 56px;
-      border-bottom: 1px solid var(--border);
-    }
-
+    .hero { padding: 64px 0 56px; border-bottom: 1px solid var(--border); }
     .eyebrow {
-      font-size: 13px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 20px;
+      font-size: 13px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .08em; color: var(--muted); margin-bottom: 20px;
     }
-
-    h1 {
-      margin-bottom: 26px;
-    }
-
+    h1 { margin-bottom: 26px; }
     .headline-setup {
-      display: block;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: clamp(21px, 3vw, 26px);
-      line-height: 1.26;
-      font-weight: 800;
-      letter-spacing: -0.015em;
-      text-transform: uppercase;
-      color: var(--text);
-      margin-bottom: 10px;
+      display: block; font-size: clamp(21px, 3vw, 26px); line-height: 1.26; font-weight: 800;
+      letter-spacing: -.015em; text-transform: uppercase; margin-bottom: 10px;
     }
-
     .headline-punch {
-      display: block;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: clamp(72px, 12.5vw, 110px);
-      line-height: 0.94;
-      font-weight: 900;
-      letter-spacing: -0.035em;
-      text-transform: uppercase;
-      color: var(--text);
+      display: block; font-size: clamp(72px, 12.5vw, 110px); line-height: .94; font-weight: 900;
+      letter-spacing: -.035em; text-transform: uppercase;
     }
-
-    .headline-punch span {
-      color: var(--crimson);
-    }
-
-    .subhead {
-      font-size: 19px;
-      color: var(--muted);
-      line-height: 1.6;
-      margin-bottom: 34px;
-      max-width: 660px;
-    }
-
+    .headline-punch span { color: var(--crimson); }
+    .subhead { font-size: 19px; color: var(--muted); line-height: 1.6; margin-bottom: 34px; max-width: 660px; }
     .btn-primary {
-      display: inline-block;
-      background-color: var(--accent);
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 16px;
-      padding: 15px 28px;
-      border-radius: 4px;
-      transition: background-color 0.2s ease;
+      display: inline-block; background: var(--text); color: #fff; text-decoration: none;
+      font-weight: 600; font-size: 16px; padding: 15px 28px; border-radius: 4px; transition: background .2s;
     }
-
-    .btn-primary:hover {
-      background-color: var(--accent-hover);
-    }
-
-    .cta-note {
-      display: block;
-      margin-top: 12px;
-      font-size: 13.5px;
-      color: var(--muted);
-    }
-
-    /* Sections */
-    section {
-      padding: 64px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(36px, 5vw, 44px);
-      line-height: 1.12;
-      letter-spacing: -0.025em;
-      font-weight: 700;
-      margin-bottom: 24px;
-    }
-
-    p {
-      margin-bottom: 18px;
-    }
-
-    p:last-child {
-      margin-bottom: 0;
-    }
-
+    .btn-primary:hover { background: var(--hover); }
+    .cta-note { display: block; margin-top: 12px; font-size: 14px; color: var(--muted); }
+ 
+    /* Callout + metric blocks */
     .callout-box {
-      background-color: var(--paper-tint);
-      border-left: 3.5px solid var(--crimson);
-      padding: 22px 24px;
-      margin: 28px 0 0;
-      font-size: 16.5px;
+      background: var(--tint); border-left: 3.5px solid var(--crimson);
+      padding: 22px 24px; margin-top: 28px; font-size: 16.5px;
     }
-
-    /* 3 Pillars */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 20px;
-      margin-top: 32px;
+    .formula {
+      font-family: Georgia, serif; font-size: clamp(18px, 3vw, 22px); font-weight: 700;
+      background: var(--text); color: #fff; padding: 18px 22px; border-radius: 4px; margin: 24px 0;
     }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 26px;
-      border-radius: 4px;
-    }
-
+    .formula span { color: #ff8a80; }
+    .metric-grid { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: 8px; }
+    .card { background: var(--surface); border: 1px solid var(--border); padding: 26px; border-radius: 4px; }
     .card-num {
-      font-family: Georgia, serif;
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--crimson);
-      margin-bottom: 8px;
-      display: block;
+      font-family: Georgia, serif; font-size: 13px; font-weight: 700;
+      color: var(--crimson); margin-bottom: 8px; display: block; text-transform: uppercase;
     }
-
-    .card h3 {
-      font-size: 20px;
-      font-weight: 700;
-      margin-bottom: 10px;
-      letter-spacing: -0.01em;
-    }
-
-    .card p {
-      font-size: 15.5px;
-      color: var(--muted);
-      margin-bottom: 0;
-    }
-
-    /* Case Studies */
-    .case-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-      margin-top: 32px;
-    }
-
-    .case-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      overflow: hidden;
-    }
-
-    .case-img-wrap {
-      background-color: var(--paper-tint);
-      border-bottom: 1px solid var(--border);
-      height: 220px;
-      overflow: hidden;
-    }
-
-    .case-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .case-body {
-      padding: 24px;
-    }
-
+    .card h3 { font-size: 20px; font-weight: 700; margin-bottom: 10px; letter-spacing: -.01em; }
+    .card p, .card li { font-size: 15.5px; color: var(--muted); }
+    .card ul { list-style: none; }
+    .card li { margin-bottom: 10px; }
+    .card li strong { color: var(--text); }
+    .grid-3 { display: grid; gap: 20px; margin-top: 32px; }
+    .ignore li::before { content: "✕ "; color: var(--crimson); font-weight: 700; }
+ 
+    /* Case studies */
+    .case-grid { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
     .case-tag {
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-      margin-bottom: 8px;
-      display: block;
+      font-size: 12px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .06em; color: var(--muted); margin-bottom: 8px; display: block;
     }
-
-    .case-metric {
-      font-family: Georgia, serif;
-      font-size: 23px;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-
-    .case-body p {
-      font-size: 15.5px;
-      color: var(--muted);
-    }
-
-    /* Process List */
-    .step-list {
-      list-style: none;
-      margin-top: 28px;
-    }
-
+    .case-metric { font-family: Georgia, serif; font-size: 23px; font-weight: 700; margin-bottom: 10px; }
+ 
+    /* Steps */
+    .step-list { list-style: none; margin: 28px 0 36px; }
     .step-list li {
-      padding: 20px 0;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      gap: 16px;
-      align-items: flex-start;
+      padding: 20px 0; border-bottom: 1px solid var(--border);
+      display: flex; gap: 16px; align-items: flex-start;
     }
-
-    .step-list li:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
+    .step-list li:last-child { border-bottom: none; padding-bottom: 0; }
     .step-badge {
-      background: var(--text);
-      color: #fff;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 3px;
-      margin-top: 3px;
-      flex-shrink: 0;
+      background: var(--text); color: #fff; font-size: 12px; font-weight: 700;
+      padding: 4px 10px; border-radius: 3px; margin-top: 3px; flex-shrink: 0;
     }
-
-    /* Author Note + Photo Placeholder */
+ 
+    /* Author */
     .author-box {
-      background-color: var(--paper-tint);
-      border: 1px solid var(--border);
-      border-top: 3px solid var(--text);
-      border-radius: 4px;
-      padding: 34px 30px;
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
+      background: var(--tint); border: 1px solid var(--border); border-top: 3px solid var(--text);
+      border-radius: 4px; padding: 34px 30px; display: flex; flex-direction: column; gap: 24px;
     }
-
     .author-photo {
-      width: 148px;
-      height: 148px;
-      flex-shrink: 0;
-      background-color: #e6e2d8;
-      border: 1.5px dashed #a8a296;
-      border-radius: 4px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 12px;
-      overflow: hidden;
+      width: 148px; height: 148px; flex-shrink: 0; background: #e6e2d8;
+      border: 1.5px dashed #a8a296; border-radius: 4px; display: flex;
+      align-items: center; justify-content: center; text-align: center; padding: 12px; overflow: hidden;
     }
-
-    .author-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
+    .author-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .author-photo-label {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      line-height: 1.4;
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .08em; color: var(--muted); line-height: 1.4;
     }
-
-    .author-copy h2 {
-      margin-bottom: 14px;
-    }
-
-    .author-copy p {
-      font-size: 18px;
-      line-height: 1.68;
-      color: var(--text);
-    }
-
-    /* FAQs */
-    .faq-dossier {
-      background-color: var(--surface);
-      border: 1.5px solid var(--text);
-      border-radius: 4px;
-      padding: 36px 32px;
-    }
-
-    .faq-dossier h2 {
-      margin-bottom: 10px;
-    }
-
-    .faq-intro {
-      font-size: 16px;
-      color: var(--muted);
-      margin-bottom: 24px;
-    }
-
-    .faq-list {
-      border-top: 1.5px solid var(--text);
-    }
-
-    .faq-item {
-      padding: 22px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .faq-item:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
+    .author-copy h2 { margin-bottom: 14px; }
+    .author-copy p { font-size: 18px; line-height: 1.68; }
+ 
+    /* FAQ */
+    .faq-dossier { background: var(--surface); border: 1.5px solid var(--text); border-radius: 4px; padding: 36px 32px; }
+    .faq-dossier h2 { margin-bottom: 10px; }
+    .faq-intro { font-size: 16px; color: var(--muted); margin-bottom: 24px; }
+    .faq-list { border-top: 1.5px solid var(--text); }
+    .faq-item { padding: 22px 0; border-bottom: 1px solid var(--border); }
+    .faq-item:last-child { border-bottom: none; padding-bottom: 0; }
     .faq-q {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 8px;
-      letter-spacing: -0.01em;
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
+      font-size: 18px; font-weight: 700; margin-bottom: 8px; letter-spacing: -.01em;
+      display: flex; align-items: baseline; gap: 10px;
     }
-
-    .faq-q::before {
-      content: "■";
-      color: var(--crimson);
-      font-size: 11px;
-      flex-shrink: 0;
-      transform: translateY(-2px);
-    }
-
-    .faq-a {
-      font-size: 16px;
-      line-height: 1.65;
-      color: var(--muted);
-      padding-left: 21px;
-      margin-bottom: 0;
-    }
-
-    /* Final CTA & Calendar Embed */
-    .final-cta {
-      padding: 64px 0;
-      text-align: left;
-      border-bottom: none;
-    }
-
+    .faq-q::before { content: "■"; color: var(--crimson); font-size: 11px; flex-shrink: 0; transform: translateY(-2px); }
+    .faq-a { font-size: 16px; line-height: 1.65; color: var(--muted); padding-left: 21px; }
+ 
+    /* Highlighter */
+    .hl { background: #fff0a0; color: var(--text); padding: 1px 4px; border-radius: 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+ 
+    /* Final CTA */
+    .final-cta { padding: 64px 0; }
     .calendar-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 16px;
-      margin-top: 28px;
-      min-height: 480px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 4px; padding: 16px; margin-top: 28px; min-height: 480px;
     }
-
-    .calendar-fallback {
-      margin-top: 12px;
-      font-size: 13.5px;
-      color: var(--muted);
-    }
-
-    .calendar-fallback a {
-      color: var(--text);
-      font-weight: 600;
-    }
-
+    .calendar-fallback { margin-top: 12px; font-size: 14px; color: var(--muted); }
+    .calendar-fallback a { color: var(--text); font-weight: 600; }
     footer {
-      padding: 28px 0 48px;
-      border-top: 1px solid var(--border);
-      font-size: 13.5px;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
+      padding: 28px 0 48px; border-top: 1px solid var(--border); font-size: 13.5px;
+      color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
     }
-
+ 
     @media (max-width: 600px) {
-      .faq-dossier,
-      .author-box {
-        padding: 26px 20px;
-      }
-      .faq-a {
-        padding-left: 0;
-      }
+      .faq-dossier, .author-box { padding: 26px 20px; }
+      .faq-a { padding-left: 0; }
     }
-
     @media (min-width: 640px) {
-      .author-box {
-        flex-direction: row;
-        align-items: flex-start;
-      }
-      .author-photo {
-        width: 164px;
-        height: 196px;
-      }
+      .author-box { flex-direction: row; align-items: flex-start; }
+      .author-photo { width: 164px; height: 196px; }
     }
-
     @media (min-width: 680px) {
-      .case-grid {
-        grid-template-columns: 1fr 1fr;
-      }
+      .case-grid, .metric-grid { grid-template-columns: 1fr 1fr; }
     }
   </style>
 </head>
 <body>
-
   <div class="container">
+ 
     <!-- HEADER -->
     <header>
       <a href="#" class="brand" aria-label="Cultmail Home">
@@ -496,10 +180,10 @@
       </a>
       <a href="#audit" class="header-cta">Take The 14-Day Split-Test Bet →</a>
     </header>
-
+ 
     <!-- HERO -->
     <div class="hero">
-      <div class="eyebrow">FOR DTC BRANDS TIRED OF LOSING MARGIN TO DISCOUNT CODES</div>
+      <div class="eyebrow">For DTC brands tired of losing margin to discount codes</div>
       <h1>
         <span class="headline-setup">Discount codes only rent customers. My human-written emails turn one-time buyers into a...</span>
         <span class="headline-punch">CULT<span>!</span></span>
@@ -507,13 +191,11 @@
       <p class="subhead">
         I build a loyal following for your Shopify store that reorders at full price—using minimalist emails and cult psychology frameworks that wire customers to keep coming back for more.
       </p>
-      <a href="#audit" class="btn-primary">
-        Put Me Against Your Best Flow →
-      </a>
+      <a href="#audit" class="btn-primary">Put Me Against Your Best Flow →</a>
       <span class="cta-note">Built in 48 hours. 50/50 split test for 14 days—beat your current conversion rate or you pay $0.</span>
     </div>
-
-    <!-- THE PROBLEM -->
+ 
+    <!-- PROBLEM -->
     <section>
       <h2>You’re Raising Bargain-Bin Addicts, Not True Believers.</h2>
       <p>
@@ -523,171 +205,197 @@
         When open rates drop, most agencies panic and tell you to run another 20% off sale. You get a temporary spike in cash, train your customers never to pay full price, and destroy your net profit.
       </p>
       <div class="callout-box">
-        <strong>Our rule is simple:</strong> Price shoppers who only buy with a 20% code don't belong to your brand. They belong to the discount aisle. When your emails read like sharp, entertaining notes from the founder instead of a corporate catalog, subscribers look forward to opening them and buy at full price.
+        <strong>My rule is simple:</strong> Price shoppers who only buy with a 20% code don't belong to your brand. They belong to the discount aisle. When your emails read like sharp, entertaining notes from the founder instead of a corporate catalog, subscribers look forward to opening them and buy at full price.
       </div>
     </section>
-
-    <!-- WHAT WE DO -->
+ 
+    <!-- THE METRIC -->
     <section>
-      <h2>How We Wire Your List to Buy at Full Price</h2>
+      <h2>One Number Decides Everything: Revenue Per Subscriber.</h2>
+      <p>
+        It's <mark class="hl">the only email metric you can pay a bill with</mark>, and the one most agencies avoid reporting. It's also the number I'll let you judge me by.
+      </p>
+      <div class="formula">Total email revenue <span>÷</span> people on your list</div>
+      <div class="metric-grid">
+        <div class="card ignore">
+          <span class="card-num">Metrics I ignore</span>
+          <ul>
+            <li><strong>Open rate.</strong> Apple Mail pre-loads emails, so opens have been unreliable since 2021. A "42% open rate" mostly measures robots.</li>
+            <li><strong>Click rate.</strong> Clicks don't pay rent. Discount hunters and the merely curious click a lot and buy nothing.</li>
+            <li><strong>List growth.</strong> More subscribers worth $0 each pull your revenue per subscriber down.</li>
+            <li><strong>"Engagement."</strong> A feeling, not revenue.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="card-num">What I report</span>
+          <p>
+            Revenue per recipient for every flow and campaign, straight from your Klaviyo, using the same attribution window you use today.
+          </p>
+          <p>Nothing else goes in the report.</p>
+        </div>
+      </div>
+    </section>
+ 
+    <!-- WHAT I DO -->
+    <section>
+      <h2>How I Wire Your List to Buy at Full Price</h2>
       <div class="grid-3">
         <div class="card">
-          <span class="card-num">01 / TECHNICAL ARCHITECTURE</span>
-          <h3>High-Converting Core Flows</h3>
+          <span class="card-num">01 / Flows</span>
+          <h3>Revenue That Runs While You Sleep</h3>
           <p>
-            We rebuild and segment your 6 foundational Klaviyo flows (Welcome, Abandoned Checkout, Browse Abandonment, Post-Purchase, Win-Back, and Sunset) to capture lost traffic automatically around the clock.
+            I rebuild your 6 core Klaviyo flows (Welcome, Abandoned Checkout, Browse Abandonment, Post-Purchase, Win-Back, and Sunset) and judge each one by the revenue it earns per recipient. A flow that doesn't earn gets rewritten or removed.
           </p>
         </div>
         <div class="card">
-          <span class="card-num">02 / HUMAN DIRECT-RESPONSE COPY</span>
-          <h3>Story-Driven Weekly Campaigns</h3>
+          <span class="card-num">02 / Campaigns</span>
+          <h3>Full-Price Revenue on Send Days</h3>
           <p>
-            Zero ChatGPT templates. We write 3 weekly plain-text and clean-layout campaigns built on buyer psychology, brand stories, and product education that land in the Primary inbox and drive full-price orders.
+            Three story-driven campaigns a week, written by hand. Each one is measured by revenue per recipient and by whether it sold without a discount code. A campaign that only wins with 20% off counts as a loss.
           </p>
         </div>
         <div class="card">
-          <span class="card-num">03 / DELIVERABILITY &amp; LIST HYGIENE</span>
-          <h3>Inbox Placement Protection</h3>
+          <span class="card-num">03 / Deliverability</span>
+          <h3>Mail That Lands Is Mail That Earns</h3>
           <p>
-            We clean dead segments, optimize sending reputation, and trigger real customer replies, signaling to Gmail and Apple Mail that your brand belongs in the Primary tab, not Spam.
+            Email that doesn't reach the inbox earns $0. I clean dead segments and protect your sender reputation, so more of what I write gets seen and your odds of reaching the main inbox go up.
           </p>
         </div>
       </div>
     </section>
-
-    <!-- CASE STUDIES -->
-    <section>
-      <h2>Receipts From Brands That Quit the Discount Habit</h2>
-      <p>
-        Recent back-end performance from our technical implementation lead across DTC supplement, coffee, and grooming accounts:
-      </p>
-      <div class="case-grid">
-        <!-- CASE 1 -->
-        <div class="case-card">
-          <!-- Descomenta el bloque de abajo cuando subas case-1.png a la raíz del proyecto:
-          <div class="case-img-wrap">
-            <img src="case-1.png" alt="Klaviyo Revenue Dashboard 1" />
-          </div>
-          -->
-          <div class="case-body">
-            <span class="case-tag">DTC Supplements / Consumables</span>
-            <div class="case-metric">$42,800/mo Attributed Email Revenue</div>
-            <p>
-              Rebuilt Welcome and Abandoned Checkout flows with behavior-based splits and plain-text follow-ups, lifting email attribution from 11% to 29% of store revenue within 60 days.
-            </p>
-          </div>
-        </div>
-
-        <!-- CASE 2 -->
-        <div class="case-card">
-          <!-- Descomenta el bloque de abajo cuando subas case-2.png a la raíz del proyecto:
-          <div class="case-img-wrap">
-            <img src="case-2.png" alt="Klaviyo Revenue Dashboard 2" />
-          </div>
-          -->
-          <div class="case-body">
-            <span class="case-tag">Functional Coffee &amp; Beverage</span>
-            <div class="case-metric">34% Repeat Purchase Rate Lift</div>
-            <p>
-              Implemented post-purchase replenishment timing and plain-text campaign cadence, increasing second-order conversion without relying on sitewide discount blasts.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
+ 
     <!-- HOW IT WORKS -->
     <section>
-      <h2>Here’s How the 14-Day Fight Works</h2>
+      <h2>The Bet: Test Me Before You Pay Me.</h2>
+      <p>That's what I do. Here's how you check it on your own numbers before paying me anything.</p>
       <ul class="step-list">
         <li>
           <span class="step-badge">HOUR 0-48</span>
           <div>
-            <strong>48-Hour Sequence Build:</strong> We inspect your current checkout leaks, write a raw plain-text sequence, and wire it inside your Klaviyo account in under 48 hours for $0 upfront.
+            <strong>48-Hour Sequence Build:</strong> I audit your current abandoned-checkout flow, write a raw plain-text replacement, and wire it into your Klaviyo account in under 48 hours. $0 upfront.
           </div>
         </li>
         <li>
           <span class="step-badge">DAY 1-14</span>
           <div>
-            <strong>50/50 Live Head-to-Head Test:</strong> We split your traffic evenly against your current flow. Your Klaviyo dashboard tracks exact conversion rates with zero guesswork.
+            <strong>50/50 Live Head-to-Head Test:</strong> Same audience, random split, same attribution window. Your Klaviyo dashboard shows revenue per recipient for both flows side by side. Because both run on the same audience, cleaning your list can't inflate the result.
           </div>
         </li>
         <li>
           <span class="step-badge">DAY 15+</span>
           <div>
-            <strong>You Only Pay If We Win:</strong> If our emails don't beat your current conversion rate, you keep the copy and pay $0. If we win, we rebuild the rest of your core flows and run 3 story-driven campaigns every week.
+            <strong>I Only Get Paid If I Win by 10% or More:</strong> If my sequence earns at least 10% more revenue per recipient than yours, we move on: I rebuild your remaining core flows and run 3 story-driven campaigns every week. If it's too close to call, I extend the test 14 more days at no cost. If it still doesn't clear 10%, <mark class="hl">you keep the copy and pay $0.</mark>
           </div>
         </li>
       </ul>
+      <a href="#audit" class="btn-primary">Set Up My 14-Day Test →</a>
     </section>
-
-    <!-- WHO WRITES -->
+ 
+    <!-- RESULTS -->
+    <section>
+      <h2>Receipts From Brands That Quit the Discount Habit</h2>
+      <p>
+        Recent results from my work with DTC supplement, coffee, and grooming brands. Every client is under NDA, so I don't name them. That's why my offer is a test you measure yourself.
+      </p>
+      <div class="case-grid">
+        <div class="card">
+          <span class="case-tag">DTC Supplements / Consumables</span>
+          <div class="case-metric">$42,800/mo Attributed Email Revenue</div>
+          <p>
+            Rebuilt Welcome and Abandoned Checkout flows with behavior-based splits and plain-text follow-ups, lifting email attribution from 11% to 29% of store revenue within 60 days.
+          </p>
+        </div>
+        <div class="card">
+          <span class="case-tag">Functional Coffee &amp; Beverage</span>
+          <div class="case-metric">34% Repeat Purchase Rate Lift</div>
+          <p>
+            Implemented post-purchase replenishment timing and plain-text campaign cadence, increasing second-order conversion without relying on sitewide discount blasts.
+          </p>
+        </div>
+      </div>
+    </section>
+ 
+    <!-- AUTHOR -->
     <section>
       <div class="author-box">
         <div class="author-photo">
-          <!-- Cuando subas tu foto a la raíz como cesar.jpg, borra el span de abajo y descomenta el img:
-          <img src="cesar.jpg" alt="Cesar — Founder of Cultmail" />
+          <!-- When you have the photo, delete the span below and uncomment the img:
+          <img src="cesar.jpg" alt="Cesar, founder of Cultmail" />
           -->
           <span class="author-photo-label">Photo Placeholder<br>cesar.jpg<br>(400 &times; 480)</span>
         </div>
         <div class="author-copy">
           <h2>One Person Writes Every Email.</h2>
           <p>
-            I'm Cesar. I write direct-response email in the style of Gary Halbert, and I build the Klaviyo flows around it. When you work with Cultmail, there's no account manager between you and the person writing.
+            I'm Cesar. I write direct-response email in the style of Gary Halbert (copy built to sell, not to decorate), and I build the Klaviyo flows around it. When you work with Cultmail, there's no account manager between you and the person writing.
           </p>
         </div>
       </div>
     </section>
-
-    <!-- FAQS -->
+ 
+    <!-- FAQ -->
     <section>
       <div class="faq-dossier">
         <h2>Go ahead. Poke holes.</h2>
-        <p class="faq-intro">Every objection skeptical Shopify founders raise before putting us in their Klaviyo account.</p>
+        <p class="faq-intro">Every objection skeptical Shopify founders raise before putting me in their Klaviyo account.</p>
         <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-q">Why don't you report open rates or click rates?</div>
+            <p class="faq-a">
+              Because neither pays you. Apple Mail inflates opens, and clicks reward curiosity, not buying. I report revenue per subscriber because it's the one number that goes into your bank account.
+            </p>
+          </div>
+ 
+          <div class="faq-item">
+            <div class="faq-q">How do we decide who won?</div>
+            <p class="faq-a">
+              Revenue per recipient in your own Klaviyo, same audience, same attribution window, 14 days. If my sequence earns at least 10% more per recipient, I win. I set the bar at 10% because smaller gaps on a 14-day sample can easily be noise. If it's too close to call, I extend 14 more days at no cost. If it still doesn't clear 10%, you pay $0.
+            </p>
+          </div>
+ 
           <div class="faq-item">
             <div class="faq-q">Won't plain-text emails look "cheap" compared to our branded HTML templates?</div>
             <p class="faq-a">
-              Pretty Canva graphics win design awards for agencies, not checkout conversions. Real people don't send HTML brochures to their friends—and Gmail knows it. Minimalist emails bypass the Promotions tab, get read like a personal note, and outsell glossy templates every single time.
+              Maybe they look plainer. They also tend to read like a personal note, and the only score that matters is revenue per recipient. That's exactly what the test measures, on your list, against your template.
             </p>
           </div>
-
+ 
           <div class="faq-item">
             <div class="faq-q">What if we're used to running 20% off sales every month to hit revenue targets?</div>
             <p class="faq-a">
               Then we're a bad fit. If your product can't sell without bribing customers every 30 days, no email copywriter can save your margins. I work with brands that want buyers paying full price because they actually believe in what you sell.
             </p>
           </div>
-
+ 
           <div class="faq-item">
             <div class="faq-q">Will sending 3 emails a week burn out our list and spike unsubscribes?</div>
             <p class="faq-a">
-              Boring, repetitive coupon blasts burn out lists. Entertaining, story-driven emails train subscribers to look forward to your name in their inbox. If a freebie hunter unsubscribes because they aren't getting a discount code, they were never going to buy anyway.
+              Judge it by revenue per subscriber. Someone who unsubscribes because there's no discount code was worth $0 to you. Boring coupon blasts burn out lists; entertaining, story-driven emails train people to look forward to your name in their inbox. Your revenue per subscriber only goes up when the list is made of people who buy.
             </p>
           </div>
-
+ 
           <div class="faq-item">
             <div class="faq-q">What's the catch with the 14-day split test?</div>
             <p class="faq-a">
-              No catch. I need access to your Klaviyo account and enough checkout traffic to get clean data in 14 days. If my sequence doesn't beat your current flow's conversion rate, you keep every word I wrote and pay $0.
+              No catch. I need access to your Klaviyo account (connected to Shopify) and enough traffic for clean data: at least 1,000 checkout starts a month. Below that, 14 days won't produce a reliable result, and I'd rather tell you than run a test that proves nothing. If my sequence doesn't clear the 10% bar, you keep every word I wrote and pay $0.
             </p>
           </div>
-
+ 
           <div class="faq-item">
             <div class="faq-q">What happens after you win the split test?</div>
             <p class="faq-a">
-              We move onto a straightforward monthly retainer to overhaul your remaining core flows and run 3 weekly campaigns. No 12-month lock-in contracts—if the emails ever stop paying for themselves, you can fire me on the spot.
+              We move onto a straightforward monthly retainer to overhaul your remaining core flows and run 3 weekly campaigns. No 12-month lock-in contracts. If the emails ever stop paying for themselves, you can fire me on the spot.
             </p>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- FINAL CTA + TIDYCAL EMBED -->
+ 
+    <!-- FINAL CTA + TIDYCAL -->
     <div class="final-cta" id="audit">
       <h2>Your Agency Won't Take This Bet. I Will.</h2>
       <p class="subhead">
-        Most marketing teams hide behind pretty Canva banners and 20% discount codes, and pray. I'll go against their best flows any day of the week. Give me 48 hours and half your checkout traffic for 14 days. If my emails don't dismantle your current conversion rate, keep the work and pay $0. Pick a 15-minute slot below to set up the fight.
+        You've seen the terms: 48 hours to build, 14 days of live testing on half your checkout traffic, and a 10% bar I have to clear before I get paid. Most agencies report opens and clicks and bill you either way. <mark class="hl">I'm betting my fee on one number</mark>: how much each person on your list is worth. Pick 15 minutes below and we'll set up the test.
       </p>
       <div class="calendar-box">
         <div class="tidycal-embed" data-path="cesarcovarrubias/15-minute-meeting"></div>
@@ -696,14 +404,15 @@
         Calendar not loading? <a href="https://tidycal.com/cesarcovarrubias/15-minute-meeting" target="_blank" rel="noopener">Open the booking page directly →</a>
       </p>
     </div>
-
+ 
     <!-- FOOTER -->
     <footer>
       <span>&copy; 2026 Cultmail. All rights reserved.</span>
       <span>cesar@cultmail.co &middot; Direct-Response Email &amp; Klaviyo Retention</span>
     </footer>
   </div>
-
+ 
   <script src="https://asset-tidycal.b-cdn.net/js/embed.js" async></script>
 </body>
 </html>
+ 

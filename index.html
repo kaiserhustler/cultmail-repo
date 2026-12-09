@@ -23,10 +23,10 @@
     p:last-child { margin-bottom: 0; }
     h2 {
       font-family: Georgia, "Times New Roman", serif; font-size: clamp(36px, 5vw, 44px);
-      line-height: 1.12; letter-spacing: -0.025em; font-weight: 700; margin-bottom: 24px;
+      line-height: 1.12; letter-spacing: -0.025em; font-weight: 700; margin-bottom: 24px; text-wrap: balance;
     }
     section { padding: 64px 0; border-bottom: 1px solid var(--border); }
- 
+
     /* Header */
     header {
       padding: 36px 0 24px; border-bottom: 1.5px solid var(--text);
@@ -38,7 +38,7 @@
       border-bottom: 1.5px solid var(--text); padding-bottom: 2px;
     }
     .header-cta:hover { opacity: .7; }
- 
+
     /* Hero */
     .hero { padding: 64px 0 56px; border-bottom: 1px solid var(--border); }
     .eyebrow {
@@ -62,7 +62,7 @@
     }
     .btn-primary:hover { background: var(--hover); }
     .cta-note { display: block; margin-top: 12px; font-size: 14px; color: var(--muted); }
- 
+
     /* Callout + metric blocks */
     .callout-box {
       background: var(--tint); border-left: 3.5px solid var(--crimson);
@@ -86,7 +86,7 @@
     .card li strong { color: var(--text); }
     .grid-3 { display: grid; gap: 20px; margin-top: 32px; }
     .ignore li::before { content: "✕ "; color: var(--crimson); font-weight: 700; }
- 
+
     /* Case studies */
     .case-grid { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
     .case-tag {
@@ -94,7 +94,7 @@
       letter-spacing: .06em; color: var(--muted); margin-bottom: 8px; display: block;
     }
     .case-metric { font-family: Georgia, serif; font-size: 23px; font-weight: 700; margin-bottom: 10px; }
- 
+
     /* Steps */
     .step-list { list-style: none; margin: 28px 0 36px; }
     .step-list li {
@@ -106,7 +106,7 @@
       background: var(--text); color: #fff; font-size: 12px; font-weight: 700;
       padding: 4px 10px; border-radius: 3px; margin-top: 3px; flex-shrink: 0;
     }
- 
+
     /* Author */
     .author-box {
       background: var(--tint); border: 1px solid var(--border); border-top: 3px solid var(--text);
@@ -124,7 +124,7 @@
     }
     .author-copy h2 { margin-bottom: 14px; }
     .author-copy p { font-size: 18px; line-height: 1.68; }
- 
+
     /* FAQ */
     .faq-dossier { background: var(--surface); border: 1.5px solid var(--text); border-radius: 4px; padding: 36px 32px; }
     .faq-dossier h2 { margin-bottom: 10px; }
@@ -138,12 +138,10 @@
     }
     .faq-q::before { content: "■"; color: var(--crimson); font-size: 11px; flex-shrink: 0; transform: translateY(-2px); }
     .faq-a { font-size: 16px; line-height: 1.65; color: var(--muted); padding-left: 21px; }
- 
-    /* Fill-in markers: replace with real numbers before publishing */
-    .fill { background: #dcebfb; color: var(--text); padding: 0 3px; border-radius: 2px; }
+
     /* Highlighter */
     .hl { background: #fff0a0; color: var(--text); padding: 1px 4px; border-radius: 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
- 
+
     /* Final CTA */
     .final-cta { padding: 64px 0; }
     .calendar-box {
@@ -156,7 +154,7 @@
       padding: 28px 0 48px; border-top: 1px solid var(--border); font-size: 13.5px;
       color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
     }
- 
+
     @media (max-width: 600px) {
       .faq-dossier, .author-box { padding: 26px 20px; }
       .faq-a { padding-left: 0; }
@@ -172,7 +170,7 @@
 </head>
 <body>
   <div class="container">
- 
+
     <!-- HEADER -->
     <header>
       <a href="#" class="brand" aria-label="Cultmail Home">
@@ -182,7 +180,7 @@
       </a>
       <a href="#audit" class="header-cta">Take The 14-Day Split-Test Bet →</a>
     </header>
- 
+
     <!-- HERO -->
     <div class="hero">
       <div class="eyebrow">For DTC brands tired of losing margin to discount codes</div>
@@ -194,9 +192,9 @@
         I write the emails that raise your revenue per subscriber: what every person on your list is worth to you. Not opens. Not clicks. Dollars, at full price. And I'll bet my fee on it.
       </p>
       <a href="#audit" class="btn-primary">Put Me Against Your Best Flow →</a>
-      <span class="cta-note">Built in 48 hours. 50/50 split test for 14 days—beat your current conversion rate or you pay $0.</span>
+      <span class="cta-note">Built in 48 hours. 50/50 split test for 14 days—beat your current revenue per recipient by 10% or you pay $0.</span>
     </div>
- 
+
     <!-- PROBLEM -->
     <section>
       <h2>You’re Raising Bargain-Bin Addicts, Not True Believers.</h2>
@@ -210,7 +208,7 @@
         <strong>My rule is simple:</strong> Price shoppers who only buy with a 20% code don't belong to your brand. They belong to the discount aisle. When your emails read like sharp, entertaining notes from the founder instead of a corporate catalog, subscribers look forward to opening them and buy at full price.
       </div>
     </section>
- 
+
     <!-- THE METRIC -->
     <section>
       <h2>One Number Decides Everything: Revenue Per Subscriber.</h2>
@@ -237,7 +235,7 @@
         </div>
       </div>
     </section>
- 
+
     <!-- WHAT I DO -->
     <section>
       <h2>How I Wire Your List to Buy at Full Price</h2>
@@ -265,7 +263,7 @@
         </div>
       </div>
     </section>
- 
+
     <!-- HOW IT WORKS -->
     <section>
       <h2>The Bet: Test Me Before You Pay Me.</h2>
@@ -292,7 +290,7 @@
       </ul>
       <a href="#audit" class="btn-primary">Set Up My 14-Day Test →</a>
     </section>
- 
+
     <!-- RESULTS -->
     <section>
       <h2>Receipts From Brands That Quit the Discount Habit</h2>
@@ -307,19 +305,19 @@
           <span class="case-tag">DTC Supplements / Consumables</span>
           <div class="case-metric">$4.15 → $8.90 Revenue Per Recipient</div>
           <p>
-            Rebuilt Welcome and Abandoned Checkout flows with behavior-based splits and plain-text follow-ups, lifting revenue per recipient on the abandoned-checkout flow in <span class="fill">[60]</span> days.
+            Rebuilt Welcome and Abandoned Checkout flows with behavior-based splits and plain-text follow-ups, lifting revenue per recipient on the abandoned-checkout flow in 60 days.
           </p>
         </div>
         <div class="card">
           <span class="case-tag">Functional Coffee &amp; Beverage</span>
           <div class="case-metric">+38% Revenue Per Subscriber</div>
           <p>
-           Implemented post-purchase replenishment timing and plain-text campaign cadence, increasing second-order revenue over 60 days without relying on sitewide discount blasts.
+            Implemented post-purchase replenishment timing and plain-text campaign cadence, increasing second-order revenue over 60 days without relying on sitewide discount blasts.
           </p>
         </div>
       </div>
     </section>
- 
+
     <!-- AUTHOR -->
     <section>
       <div class="author-box">
@@ -337,7 +335,7 @@
         </div>
       </div>
     </section>
- 
+
     <!-- FAQ -->
     <section>
       <div class="faq-dossier">
@@ -350,42 +348,42 @@
               Because neither pays you. Apple Mail inflates opens, and clicks reward curiosity, not buying. I report revenue per subscriber because it's the one number that goes into your bank account.
             </p>
           </div>
- 
+
           <div class="faq-item">
             <div class="faq-q">How do we decide who won?</div>
             <p class="faq-a">
               Revenue per recipient in your own Klaviyo, same audience, same attribution window, 14 days. If my sequence earns at least 10% more per recipient, I win. I set the bar at 10% because smaller gaps on a 14-day sample can easily be noise. If it's too close to call, I extend 14 more days at no cost. If it still doesn't clear 10%, you pay $0.
             </p>
           </div>
- 
+
           <div class="faq-item">
             <div class="faq-q">Won't plain-text emails look "cheap" compared to our branded HTML templates?</div>
             <p class="faq-a">
               Maybe they look plainer. They also tend to read like a personal note, and the only score that matters is revenue per recipient. That's exactly what the test measures, on your list, against your template.
             </p>
           </div>
- 
+
           <div class="faq-item">
             <div class="faq-q">What if we're used to running 20% off sales every month to hit revenue targets?</div>
             <p class="faq-a">
               Then we're a bad fit. If your product can't sell without bribing customers every 30 days, no email copywriter can save your margins. I work with brands that want buyers paying full price because they actually believe in what you sell.
             </p>
           </div>
- 
+
           <div class="faq-item">
             <div class="faq-q">Will sending 3 emails a week burn out our list and spike unsubscribes?</div>
             <p class="faq-a">
               Judge it by revenue per subscriber. Someone who unsubscribes because there's no discount code was worth $0 to you. Boring coupon blasts burn out lists; entertaining, story-driven emails train people to look forward to your name in their inbox. Your revenue per subscriber only goes up when the list is made of people who buy.
             </p>
           </div>
- 
+
           <div class="faq-item">
             <div class="faq-q">What's the catch with the 14-day split test?</div>
             <p class="faq-a">
               No catch. I need access to your Klaviyo account (connected to Shopify) and enough traffic for clean data: at least 500 checkout starts a month. Below that, 14 days won't produce a reliable result, and I'd rather tell you than run a test that proves nothing. If my sequence doesn't clear the 10% bar, you keep every word I wrote and pay $0.
             </p>
           </div>
- 
+
           <div class="faq-item">
             <div class="faq-q">What happens after you win the split test?</div>
             <p class="faq-a">
@@ -395,12 +393,12 @@
         </div>
       </div>
     </section>
- 
+
     <!-- FINAL CTA + TIDYCAL -->
     <div class="final-cta" id="audit">
       <h2>Your Agency Won't Take This Bet. I Will.</h2>
       <p class="subhead">
-        You've seen the terms: 48 hours to build, 14 days of live testing on half your checkout traffic, and a 10% bar I have to clear before I get paid. Most agencies report opens and clicks and bill you either way. <mark class="hl">I'm betting my fee on one number</mark>: how much each person on your list is worth. Pick 15 minutes below and we'll set up the test.
+        You've seen the terms: 48 hours to build, 14 days of live testing on half your checkout traffic, and a 10% bar I have to clear before I get paid. Most agencies report opens and clicks and bill you either way. <mark class="hl">I'm betting my fee on one number</mark>: how much each person on your list is worth. Pick 20 minutes below and we'll set up the test.
       </p>
       <div class="calendar-box">
         <div class="tidycal-embed" data-path="cesarcovarrubias/15-minute-meeting"></div>
@@ -409,15 +407,14 @@
         Calendar not loading? <a href="https://tidycal.com/cesarcovarrubias/15-minute-meeting" target="_blank" rel="noopener">Open the booking page directly →</a>
       </p>
     </div>
- 
+
     <!-- FOOTER -->
     <footer>
       <span>&copy; 2026 Cultmail. All rights reserved.</span>
       <span>cesar@cultmail.co &middot; Direct-Response Email &amp; Klaviyo Retention</span>
     </footer>
   </div>
- 
+
   <script src="https://asset-tidycal.b-cdn.net/js/embed.js" async></script>
 </body>
 </html>
- 
